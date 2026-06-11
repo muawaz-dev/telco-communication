@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #E53338;
+  --color-primary-dark: #a93226;
+  --color-primary-light: #fef2f2;
+  --color-dark: #1a1a1a;
+  --color-dark-secondary: #111111;
+}
+
+body {
+  font-family: var(--font-plus-jakarta), 'Helvetica Neue', Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
