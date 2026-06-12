@@ -16,7 +16,7 @@ export interface ServiceData {
 
 export const services: ServiceData[] = [
   {
-    id: "business-phone",
+    id: "phone-systems",
     tab: "Business Phone Systems",
     icon: (
       <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -28,12 +28,12 @@ export const services: ServiceData[] = [
     description1: "Modern business phone systems are essential for keeping your team connected and your clients impressed. Telco LTD designs and installs cloud-based VoIP and on-premise PBX solutions tailored to your company's size and workflow.",
     description2: "We partner with industry-leading providers including RingCentral, Nextiva, Vonage, and Dialpad to deliver reliable, feature-rich communication systems that scale as your business grows.",
     features: ["Cloud VoIP Setup", "On-Premise PBX", "Mobile Integration", "Auto Attendant & IVR", "Call Recording", "Unlimited Extensions"],
-    image: "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=700&auto=format&fit=crop&q=80",
+    image: "/home/business-phone-systems.webp",
     whyUs: "With years of experience, we tailor our business phone systems to fit exactly how your team works, ensuring high reliability and crystal-clear voice quality.",
     ourApproach: "We start with a comprehensive assessment of your communication needs, followed by a customized implementation plan, seamless migration, and continuous support."
   },
   {
-    id: "it-managed",
+    id: "it-services",
     tab: "IT Managed Services",
     icon: (
       <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -45,7 +45,7 @@ export const services: ServiceData[] = [
     description1: "Keep your technology running at peak performance with proactive IT managed services from Telco LTD. Our certified technicians monitor, maintain, and support your entire IT infrastructure so you can focus on running your business.",
     description2: "From network monitoring and cybersecurity to helpdesk support and hardware management, we offer comprehensive managed services packages built around your specific needs and budget.",
     features: ["24/7 Network Monitoring", "Helpdesk Support", "Cybersecurity Protection", "Hardware Management", "Cloud Services", "Disaster Recovery"],
-    image: "https://images.unsplash.com/photo-1600132806370-bf17e65e942f?w=700&auto=format&fit=crop&q=80",
+    image: "/home/it-managed-services.webp",
     whyUs: "Our proactive approach minimizes downtime and prevents issues before they impact your business, allowing you to focus on growth while we handle the technology.",
     ourApproach: "We perform a thorough IT audit, implement robust security measures, and provide 24/7 monitoring alongside rapid-response helpdesk support."
   },
@@ -62,7 +62,7 @@ export const services: ServiceData[] = [
     description1: "A properly installed cabling infrastructure is the backbone of every high-performing network. Telco LTD installs CAT6, CAT6A, and fiber optic cabling systems engineered for both VoIP and high-speed data transmission.",
     description2: "Our cabling installations are clean, clearly labeled, and built to last — meeting industry standards and manufacturer warranties. We handle everything from single offices to large campus-wide deployments.",
     features: ["CAT6 / CAT6A Cabling", "Fiber Optic Runs", "Patch Panel Installation", "Cable Management", "Campus Backbones", "Warranty Certified"],
-    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=700&auto=format&fit=crop&q=80",
+    image: "/home/cabling.webp",
     whyUs: "Our certified technicians ensure every cable is perfectly run, labeled, and tested, providing a reliable and organized foundation for your network.",
     ourApproach: "We design the cable pathways, pull and terminate all connections with precision, and rigorously test every line to guarantee maximum throughput."
   },
@@ -79,7 +79,7 @@ export const services: ServiceData[] = [
     description1: "Protect your people, assets, and data with a professionally designed security system from Telco LTD. We design and install comprehensive electronic security solutions including video surveillance, access control, and intercom systems.",
     description2: "Our security systems are tailored to your facility's unique layout and risk profile, ensuring every entry point and critical area is covered. We use only enterprise-grade equipment from trusted manufacturers.",
     features: ["IP Video Surveillance", "Access Control", "Intercom Systems", "Alarm Integration", "Remote Monitoring", "On-Site Consultation"],
-    image: "https://images.unsplash.com/photo-1496368077930-c1e31b4e5b44?w=700&auto=format&fit=crop&q=80",
+    image: "/home/security-systems.webp",
     whyUs: "We provide peace of mind by deploying cutting-edge, enterprise-grade security solutions custom-designed for the specific vulnerabilities of your facility.",
     ourApproach: "After a detailed site walk-through, we engineer a holistic security plan, install the latest hardware, and train your staff on easy-to-use management software."
   },
@@ -96,7 +96,7 @@ export const services: ServiceData[] = [
     description1: "Not sure where to start with your technology upgrade? Telco LTD offers free on-site technology consultations to help you map out the best solutions for your specific needs and budget — no pressure, no obligation.",
     description2: "Our experienced technology specialists will assess your current infrastructure, identify gaps and opportunities, and present a clear roadmap to modernize your systems in a way that makes sense for your business.",
     features: ["Free On-Site Visit", "Infrastructure Assessment", "Technology Roadmap", "Budget Planning", "Vendor Comparison", "Project Management"],
-    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=700&auto=format&fit=crop&q=80",
+    image: "/home/technology-consultation.webp",
     whyUs: "Our vendor-agnostic approach means we recommend the best solutions for *your* business, not just what's easiest to sell, ensuring long-term success.",
     ourApproach: "We sit down with your key stakeholders, analyze your current technology stack, and deliver a strategic roadmap aligned with your business objectives."
   }

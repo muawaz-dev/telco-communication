@@ -1,17 +1,10 @@
-﻿"use client";
+"use client";
 
 import { useState } from "react";
+import Image from "next/image";
+import { useScrollReveal } from "@/hooks/useScrollReveal";
 
 const slides = [
-  {
-    category: "SOUND MASKING SYSTEMS",
-    titleRed: "Sound Masking System",
-    titleBlack: "Install",
-    description:
-      "Provide your employees with a quiet, private working environment that promotes productivity and focus with a Cambridge, Atlas, or Lencore sound masking system, custom-designed by Telco LTD to fit into your space seamlessly.",
-    image:
-      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&auto=format&fit=crop&q=80",
-  },
   {
     category: "DATA CENTER SOLUTIONS",
     titleRed: "Data Center",
@@ -19,7 +12,7 @@ const slides = [
     description:
       "From rack installation to structured cabling and patch panel management, Telco LTD delivers complete data center buildouts engineered for maximum performance, airflow, and long-term scalability.",
     image:
-      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&auto=format&fit=crop&q=80",
+      "/services/cabling-systems/hero.webp",
   },
   {
     category: "BUSINESS PHONE SYSTEMS",
@@ -28,7 +21,7 @@ const slides = [
     description:
       "Upgrade your communications infrastructure with a cloud-based VoIP phone system from Telco LTD. We handle everything from equipment procurement to full installation and staff training.",
     image:
-      "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=600&auto=format&fit=crop&q=80",
+      "/services/business-phone-systems/hero.webp",
   },
   {
     category: "ELECTRONIC SECURITY",
@@ -37,7 +30,7 @@ const slides = [
     description:
       "Protect your facility 24/7 with a professionally installed IP video surveillance system. Telco LTD designs and installs camera layouts that eliminate blind spots and integrate seamlessly with your access control systems.",
     image:
-      "https://images.unsplash.com/photo-1496368077930-c1e31b4e5b44?w=600&auto=format&fit=crop&q=80",
+      "/services/security-systems/hero.webp",
   },
   {
     category: "STRUCTURED CABLING",
@@ -46,12 +39,13 @@ const slides = [
     description:
       "Clean, certified, and future-ready â€” Telco LTD installs structured cabling systems that support your current needs and scale effortlessly as your business grows. CAT6, CAT6A, and fiber optic solutions available.",
     image:
-      "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=600&auto=format&fit=crop&q=80",
+      "/home/structured-cabling.webp",
   },
 ];
 
 export default function Portfolio() {
   const [index, setIndex] = useState(0);
+  const sectionRef = useScrollReveal<HTMLDivElement>();
 
   const prev = () => setIndex((i) => (i === 0 ? slides.length - 1 : i - 1));
   const next = () => setIndex((i) => (i === slides.length - 1 ? 0 : i + 1));
@@ -66,7 +60,7 @@ export default function Portfolio() {
       <div className="absolute -right-20 -top-20 w-72 h-72 rounded-full border-[35px] border-white/10 pointer-events-none" />
       <div className="absolute right-10 bottom-0 translate-y-1/2 w-40 h-40 rounded-full border-[18px] border-white/10 pointer-events-none" />
 
-      <div className="relative z-10 max-w-5xl mx-auto px-6 lg:px-8">
+      <div ref={sectionRef} className="relative z-10 max-w-5xl mx-auto px-6 lg:px-8">
         {/* Heading */}
         <div className="mb-8">
           <p className="text-white/70 text-xs font-bold uppercase tracking-[0.2em] mb-3">
@@ -81,12 +75,15 @@ export default function Portfolio() {
         <div className="bg-white rounded-2xl overflow-hidden shadow-2xl">
           <div className="grid md:grid-cols-2">
             {/* Image */}
-            <div className="h-64 md:h-auto overflow-hidden">
-              <img
+            <div className="relative h-64 md:h-full overflow-hidden">
+              <Image
                 key={index}
                 src={slide.image}
                 alt={slide.titleRed + " " + slide.titleBlack}
-                className="w-full h-full object-cover"
+                fill
+                sizes="(max-width: 768px) 100vw, 50vw"
+                className="object-cover"
+                priority
               />
             </div>
 

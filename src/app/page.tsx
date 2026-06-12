@@ -8,7 +8,7 @@ import WhyChooseUs from "@/components/home/WhyChooseUs";
 import TeamSection from "@/components/home/TeamSection";
 import QuoteForm from "@/components/home/QuoteForm";
 import Footer from "@/components/layout/Footer";
-
+import Cta from "@/components/layout/Cta";
 export default function Home() {
   return (
     <main>
@@ -21,7 +21,7 @@ export default function Home() {
       <WhyChooseUs />
       <TeamSection />
       <QuoteForm />
-      
+      <Cta/>
     </main>
   );
 }

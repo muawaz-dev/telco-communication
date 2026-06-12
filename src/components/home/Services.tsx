@@ -1,17 +1,21 @@
 "use client";
 
 import { useState } from "react";
-
+import Link from "next/link";
 import { services } from "@/data/services";
+import Image from "next/image";
+import { useScrollReveal } from "@/hooks/useScrollReveal";
 
 export default function Services() {
   const [activeId, setActiveId] = useState(services[0].id);
+  const headerRef = useScrollReveal<HTMLDivElement>();
+  const contentRef = useScrollReveal<HTMLDivElement>({ delay: 0.1 });
   const active = services.find((s) => s.id === activeId)!;
 
   return (
     <section className="py-20 bg-gray-50" id="services">
       <div className="max-w-360 mx-auto px-6 lg:px-8">
-        <div className="text-center mb-10">
+        <div ref={headerRef} className="text-center mb-10">
           <p className="text-primary text-sm font-semibold uppercase tracking-widest mb-2">What We Offer</p>
           <h2 className="text-4xl font-extrabold text-dark mb-3">Our Services</h2>
           <div className="w-14 h-1 bg-primary mx-auto" />
@@ -31,7 +35,7 @@ export default function Services() {
           })}
         </div>
 
-        <div className="bg-white border border-gray-200 rounded-xl shadow-sm mt-2 p-8 lg:p-10">
+        <div ref={contentRef} className="bg-white border border-gray-200 rounded-xl shadow-sm mt-2 p-8 lg:p-10">
           <div className="grid lg:grid-cols-2 gap-10 items-start">
             <div>
               <h3 className="text-2xl font-extrabold text-dark leading-snug mb-4">
@@ -52,12 +56,12 @@ export default function Services() {
                   </div>
                 ))}
               </div>
-              <a href="#contact" className="inline-block px-7 py-2.5 border-2 border-primary text-primary font-semibold text-sm rounded hover:bg-primary hover:text-white transition-colors">
+              <Link href={`/services/${active.id}`} className="inline-block px-7 py-2.5 border-2 border-primary text-primary font-semibold text-sm rounded hover:bg-primary hover:text-white transition-colors">
                 Learn More
-              </a>
+              </Link>
             </div>
             <div className="overflow-hidden rounded-xl shadow-md">
-              <img key={active.id} src={active.image} alt={active.tab} className="w-full h-72 lg:h-80 object-cover" />
+              <Image key={active.id} src={active.image} alt={active.tab} width={500} height={500} className="w-full h-72 lg:h-80 object-cover" />
             </div>
           </div>
         </div>

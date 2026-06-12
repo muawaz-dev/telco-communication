@@ -1,31 +1,19 @@
 import React from "react";
 import Cta from "@/components/layout/Cta";
-
+import Image from "next/image";
+import Faq from "@/components/about/Faq";
+import PageHero from "@/components/layout/PageHero";
 export default function AboutPage() {
   return (
-    <div className="bg-gray-50 min-h-screen pb-20">
-      {/* Hero Section */}
-      <section className="relative bg-dark text-white py-24">
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute inset-0 bg-dark/80 z-10" />
-          <img
-            src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=1600&auto=format&fit=crop&q=80"
-            alt="Telco LTD office and technicians"
-            className="w-full h-full object-cover"
-          />
-        </div>
-        <div className="relative z-20 max-w-7xl mx-auto px-6 lg:px-8 text-center">
-          <p className="text-primary text-sm font-semibold uppercase tracking-widest mb-3">
-            ABOUT TELCO LTD
-          </p>
-          <h1 className="text-4xl md:text-5xl font-extrabold mb-6">
-            Our Mission & <span className="text-primary">Values</span>
-          </h1>
-          <p className="max-w-2xl mx-auto text-lg text-gray-300">
-            Providing superior telecommunications and network cabling services across Texas with an unwavering commitment to quality and customer service.
-          </p>
-        </div>
-      </section>
+    <div className="bg-gray-50 min-h-screen">
+      <PageHero
+        eyebrow="ABOUT TELCO LTD"
+        heading={<>Our Mission & <span className="text-primary">Values</span></>}
+        description="Providing superior telecommunications and network cabling services across Texas with an unwavering commitment to quality and customer service."
+        imageSrc="/services/technology-consultation/hero.webp"
+        imageAlt="About Telco LTD"
+        maxWidthClass="max-w-7xl"
+      />
 
       {/* Main Content */}
       <section className="max-w-7xl mx-auto px-6 lg:px-8 py-16">
@@ -53,10 +41,12 @@ export default function AboutPage() {
           </div>
           <div className="relative">
             <div className="overflow-hidden rounded-xl shadow-lg">
-              <img
-                src="https://images.unsplash.com/photo-1557426308-0c970094b31f?w=800&auto=format&fit=crop&q=80"
-                alt="Our tech team at work"
-                className="w-full h-96 object-cover"
+              <Image
+                src="/about/team.webp"
+                alt="Team"
+                width={600}
+                height={400}
+                className="w-full h-full object-cover"
               />
             </div>
             <div className="absolute -bottom-6 -right-6 bg-primary text-white rounded-xl p-6 shadow-xl text-center">
@@ -114,6 +104,8 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      <Faq />
 
       <Cta />
     </div>

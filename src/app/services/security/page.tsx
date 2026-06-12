@@ -1,33 +1,19 @@
 import React from "react";
 import Link from "next/link";
 import Cta from "@/components/layout/Cta";
-import Image from "next/image";
+import PageHero from "@/components/layout/PageHero";
 export default function SecurityPage() {
   return (
-    <div className="bg-gray-50 min-h-screen pb-20">
-      {/* Hero Section */}
-      <section className="relative bg-dark text-white py-24">
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute inset-0 bg-dark/80 z-10" />
-          <Image
-            src="/services/security-systems/hero.webp"
-            alt="Security Services"
-            className="w-full h-full object-cover object-top-right"
-            fill
-          />
-        </div>
-        <div className="relative z-20 max-w-360 mx-auto px-6 lg:px-8 text-center">
-          <p className="text-primary text-sm font-semibold uppercase tracking-widest mb-3">
-            SECURITY SERVICES
-          </p>
-          <h1 className="text-4xl md:text-5xl font-extrabold mb-6">
-            <span className="text-primary">Security</span> System
-          </h1>
-          <p className="max-w-2xl mx-auto text-lg text-gray-300">
-            Protect your people, assets, and data with a professionally designed security system from Telco LTD. We design and install comprehensive electronic security solutions including video surveillance, access control, and intercom systems.
-          </p>
-        </div>
-      </section>
+    <div className="bg-gray-50 min-h-screen">
+      <PageHero
+        eyebrow="SECURITY SERVICES"
+        heading={<><span className="text-primary">Security</span> System</>}
+        description="Protect your people, assets, and data with a professionally designed security system from Telco LTD. We design and install comprehensive electronic security solutions including video surveillance, access control, and intercom systems."
+        imageSrc="/services/security-systems/hero.webp"
+        imageAlt="Security Services"
+        overlayClass="bg-dark/80"
+        imageClassName="w-full h-full object-cover object-top-right"
+      />
 
       {/* Main Content */}
       <section className="max-w-360 mx-auto px-6 lg:px-8 py-16">
@@ -65,7 +51,7 @@ export default function SecurityPage() {
             <div className="bg-white p-8 rounded-xl shadow-sm border border-gray-100">
               <h3 className="text-xl font-bold text-dark mb-6 border-b pb-4">Key Features</h3>
               <ul className="space-y-4">
-                {["IP Video Surveillance", "Access Control", "Intercom Systems", "Alarm Integration", "Remote Monitoring", "On-Site Consultation"].map((feature) => (
+                {["Home Security", "Motion detection", "License plate recognition", "Wifi Cameras", "DVR, NVR", "Cloud recording","Night vision","Anywhere access","Motion alerts","Motion recording"].map((feature) => (
                   <li key={feature} className="flex items-start gap-3">
                     <span className="w-5 h-5 rounded-full bg-primary/10 text-primary flex items-center justify-center flex-shrink-0 mt-0.5">
                       <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">

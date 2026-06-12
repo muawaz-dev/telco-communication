@@ -1,34 +1,17 @@
-import Link from "next/link"; // Wait, Next.js Link is imported from "next/link", I should use "next/link"
 import React from "react";
-import Image from "next/image";
-import LinkComponent from "next/link"; // Let's use `import Link from "next/link"` to be standard
+import Link from "next/link";
 import Cta from "@/components/layout/Cta";
+import PageHero from "@/components/layout/PageHero";
 export default function BusinessPhonePage() {
   return (
-    <div className="bg-gray-50 min-h-screen pb-20">
-      {/* Hero Section */}
-      <section className="relative bg-dark text-white py-24">
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute inset-0 bg-dark/60 z-10" />
-          <Image
-            src="/services/business-phone-systems/hero.webp"
-            alt="Cabling for VoIP and Data"
-            className="w-full h-full object-cover"
-            fill
-          />
-        </div>
-        <div className="relative z-20 max-w-360 mx-auto px-6 lg:px-8 text-center">
-          <p className="text-primary text-sm font-semibold uppercase tracking-widest mb-3">
-            BUSINESS PHONE SERVICES
-          </p>
-          <h1 className="text-4xl md:text-5xl font-extrabold mb-6">
-            <span className="text-primary">Business Phone</span> Systems
-          </h1>
-          <p className="max-w-2xl mx-auto text-lg text-gray-300">
-            Modern business phone systems are essential for keeping your team connected and your clients impressed. Telco LTD designs and installs cloud-based VoIP and on-premise PBX solutions tailored to your company's size and workflow.
-          </p>
-        </div>
-      </section>
+    <div className="bg-gray-50 min-h-screen">
+      <PageHero
+        eyebrow="BUSINESS PHONE SERVICES"
+        heading={<><span className="text-primary">Business Phone</span> Systems</>}
+        description="Modern business phone systems are essential for keeping your team connected and your clients impressed. Telco LTD designs and installs cloud-based VoIP and on-premise PBX solutions tailored to your company's size and workflow."
+        imageSrc="/services/business-phone-systems/hero.webp"
+        imageAlt="Business Phone Systems"
+      />
 
       {/* Main Content */}
       <section className="max-w-360 mx-auto px-6 lg:px-8 py-16">
@@ -66,7 +49,7 @@ export default function BusinessPhonePage() {
             <div className="bg-white p-8 rounded-xl shadow-sm border border-gray-100">
               <h3 className="text-xl font-bold text-dark mb-6 border-b pb-4">Key Features</h3>
               <ul className="space-y-4">
-                {["Cloud VoIP Setup", "On-Premise PBX", "Mobile Integration", "Auto Attendant & IVR", "Call Recording", "Unlimited Extensions"].map((feature) => (
+                {["Cloud base systems", "Premise base systems", "SIP Trunks", "Soft Phones for Cell phones and Desktop", "Wifi Phones", "Bluetooth head sets","Call Center","Call Accounting","vFax","Visual voicemail"].map((feature) => (
                   <li key={feature} className="flex items-start gap-3">
                     <span className="w-5 h-5 rounded-full bg-primary/10 text-primary flex items-center justify-center flex-shrink-0 mt-0.5">
                       <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -84,9 +67,9 @@ export default function BusinessPhonePage() {
               <p className="text-gray-300 text-sm mb-6">
                 Contact our experts today for a free consultation and personalized quote.
               </p>
-              <LinkComponent href="/#contact" className="inline-block w-full py-3 bg-primary hover:bg-primary-dark text-white font-semibold rounded transition-colors">
+              <Link href="/#contact" className="inline-block w-full py-3 bg-primary hover:bg-primary-dark text-white font-semibold rounded transition-colors">
                 Contact Us
-              </LinkComponent>
+              </Link>
             </div>
           </div>
 

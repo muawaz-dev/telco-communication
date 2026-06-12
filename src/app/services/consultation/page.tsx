@@ -1,33 +1,17 @@
 import React from "react";
 import Link from "next/link";
 import Cta from "@/components/layout/Cta";
-import Image from "next/image";
+import PageHero from "@/components/layout/PageHero";
 export default function ConsultationPage() {
   return (
-    <div className="bg-gray-50 min-h-screen pb-20">
-      {/* Hero Section */}
-      <section className="relative bg-dark text-white py-24">
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute inset-0 bg-dark/60 z-10" />
-          <Image
-            src="/services/technology-consultation/hero.webp"
-            alt="Security Services"
-            className="w-full h-full object-cover"
-            fill
-          />
-        </div>
-        <div className="relative z-20 max-w-360 mx-auto px-6 lg:px-8 text-center">
-          <p className="text-primary text-sm font-semibold uppercase tracking-widest mb-3">
-            CONSULTATION SERVICES
-          </p>
-          <h1 className="text-4xl md:text-5xl font-extrabold mb-6">
-            <span className="text-primary">Technology</span> Consultation
-          </h1>
-          <p className="max-w-2xl mx-auto text-lg text-gray-300">
-            Not sure where to start with your technology upgrade? Telco LTD offers free on-site technology consultations to help you map out the best solutions for your specific needs and budget — no pressure, no obligation.
-          </p>
-        </div>
-      </section>
+    <div className="bg-gray-50 min-h-screen">
+      <PageHero
+        eyebrow="CONSULTATION SERVICES"
+        heading={<><span className="text-primary">Technology</span> Consultation</>}
+        description="Not sure where to start with your technology upgrade? Telco LTD offers free on-site technology consultations to help you map out the best solutions for your specific needs and budget — no pressure, no obligation."
+        imageSrc="/services/technology-consultation/hero.webp"
+        imageAlt="Technology Consultation"
+      />
 
       {/* Main Content */}
       <section className="max-w-360 mx-auto px-6 lg:px-8 py-16">

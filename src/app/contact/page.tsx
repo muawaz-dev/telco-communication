@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-
+import PageHero from "@/components/layout/PageHero";
 const serviceOptions = [
   "Business Phone Systems",
   "IT Managed Services",
@@ -40,28 +40,14 @@ export default function ContactPage() {
 
   return (
     <div className="bg-gray-50 min-h-screen">
-      {/* Hero Section */}
-      <section className="relative bg-dark text-white py-24">
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute inset-0 bg-dark/85 z-10" />
-          <img
-            src="https://images.unsplash.com/photo-1557426308-0c970094b31f?w=1600&auto=format&fit=crop&q=80"
-            alt="Office phone operator and wiring"
-            className="w-full h-full object-cover"
-          />
-        </div>
-        <div className="relative z-20 max-w-7xl mx-auto px-6 lg:px-8 text-center">
-          <p className="text-primary text-sm font-semibold uppercase tracking-widest mb-3">
-            GET IN TOUCH
-          </p>
-          <h1 className="text-4xl md:text-5xl font-extrabold mb-6">
-            Contact <span className="text-primary">Telco LTD</span>
-          </h1>
-          <p className="max-w-2xl mx-auto text-lg text-gray-300">
-            Have an upcoming cabling, VoIP, or IT managed service project? Reach out today to receive a free audit and estimate.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        eyebrow="GET IN TOUCH"
+        heading={<>Contact <span className="text-primary">Telco LTD</span></>}
+        description="Have an upcoming cabling, VoIP, or IT managed service project? Reach out today to receive a free audit and estimate."
+        imageSrc="/services/technology-consultation/hero.webp"
+        imageAlt="Contact Telco LTD"
+        maxWidthClass="max-w-7xl"
+      />
 
       {/* Main Content with Contact Info and Form */}
       <section className="max-w-7xl mx-auto px-6 lg:px-8 py-20">
@@ -85,8 +71,8 @@ export default function ContactPage() {
                     <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
                   ),
                   label: "Phone Support",
-                  value: "512-977-0505",
-                  href: "tel:5129770505"
+                  value: "480-945-1963",
+                  href: "tel:+14809451963"
                 },
                 {
                   icon: (
@@ -96,8 +82,8 @@ export default function ContactPage() {
                     </>
                   ),
                   label: "Email Address",
-                  value: "info@telco-data.com",
-                  href: "mailto:info@telco-data.com"
+                  value: "sales@telcoltd.com",
+                  href: "mailto:sales@telcoltd.com"
                 }
               ].map(({ icon, label, value, href }) => (
                 <div key={label} className="flex items-start gap-4">
@@ -130,8 +116,8 @@ export default function ContactPage() {
                 <div>
                   <p className="font-semibold text-dark text-sm">Physical Office</p>
                   <p className="text-gray-600 font-medium">
-                    11602 Jollyville Rd<br />
-                    Austin, TX 78759
+                    Tempe<br />
+                    Arizona, AZ 85281
                   </p>
                 </div>
               </div>
